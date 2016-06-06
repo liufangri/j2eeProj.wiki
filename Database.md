@@ -26,7 +26,7 @@ comment表:
 **id** varchar(16)  PK NN UQ  
 **time** timestamp  NN  
 **submitter** varchar(45)  NN  
-**bookId** varchar(16) NN Foreign Key(book.id)
+**bookId** varchar(16) NN Foreign Key(book.id)  
 **content** varchar(360) NN
  
 别的表后续更新
